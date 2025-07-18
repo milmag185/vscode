@@ -6,7 +6,7 @@
     "name": "Microsoft Corporation"
   },
   "license": "MIT",
-  "main": "./out/main.js",
+  "main": "./src/main.js",
   "type": "module",
   "private": true,
   "scripts": {
@@ -108,6 +108,8 @@
     "node-pty": "^1.1.0-beta33",
     "open": "^10.1.2",
     "tas-client-umd": "0.2.0",
+    "tsx": "4.20.3",
+    "vite": "*",
     "v8-inspect-profiler": "^0.1.1",
     "vscode-oniguruma": "1.7.0",
     "vscode-regexpp": "^3.1.0",

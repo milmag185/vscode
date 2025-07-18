@@ -3,18 +3,18 @@
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
-import { sumBy } from '../../../../base/common/arrays.js';
-import { TimeoutTimer } from '../../../../base/common/async.js';
-import { onUnexpectedError } from '../../../../base/common/errors.js';
-import { Disposable, toDisposable, DisposableStore } from '../../../../base/common/lifecycle.js';
-import { runOnChange, IObservableWithChange } from '../../../../base/common/observable.js';
-import { LineEdit } from '../../../../editor/common/core/edits/lineEdit.js';
-import { AnnotatedStringEdit, BaseStringEdit } from '../../../../editor/common/core/edits/stringEdit.js';
-import { StringText } from '../../../../editor/common/core/text/abstractText.js';
-import { IInstantiationService } from '../../../../platform/instantiation/common/instantiation.js';
-import { ITelemetryService } from '../../../../platform/telemetry/common/telemetry.js';
+import { sumBy } from '../../../../../base/common/arrays.js';
+import { TimeoutTimer } from '../../../../../base/common/async.js';
+import { onUnexpectedError } from '../../../../../base/common/errors.js';
+import { Disposable, toDisposable, DisposableStore } from '../../../../../base/common/lifecycle.js';
+import { runOnChange, IObservableWithChange } from '../../../../../base/common/observable.js';
+import { LineEdit } from '../../../../../editor/common/core/edits/lineEdit.js';
+import { AnnotatedStringEdit, BaseStringEdit } from '../../../../../editor/common/core/edits/stringEdit.js';
+import { StringText } from '../../../../../editor/common/core/text/abstractText.js';
+import { IInstantiationService } from '../../../../../platform/instantiation/common/instantiation.js';
+import { ITelemetryService } from '../../../../../platform/telemetry/common/telemetry.js';
 import { ArcTracker } from './arcTracker.js';
-import { IDocumentWithAnnotatedEdits, EditSourceData, createDocWithJustReason } from './documentWithAnnotatedEdits.js';
+import { IDocumentWithAnnotatedEdits, EditSourceData, createDocWithJustReason } from '../helpers/documentWithAnnotatedEdits.js';
 import type { ScmRepoBridge } from './editSourceTrackingImpl.js';
 
 export class InlineEditArcTelemetrySender extends Disposable {

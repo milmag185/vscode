@@ -341,6 +341,15 @@ class FileAccessImpl {
 			return uriOrModule;
 		}
 
+		if (typeof uriOrModule === 'string' && uriOrModule.endsWith('.mp3')) {
+			return URI.parse(globalThis._VSCODE_SRC_ROOT + uriOrModule);
+		}
+
+		if (typeof uriOrModule === 'string' && uriOrModule.endsWith('Main.js')) {
+			// the preload scripts goes through this!
+			return URI.parse(globalThis._VSCODE_SRC_ROOT + uriOrModule);
+		}
+
 		if (globalThis._VSCODE_FILE_ROOT) {
 			const rootUriOrPath = globalThis._VSCODE_FILE_ROOT;
 

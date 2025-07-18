@@ -180,7 +180,7 @@ class NodeModuleESMInterceptor extends RequireInterceptor {
 			});
 		};
 
-		nodeModule.register(NodeModuleESMInterceptor._createDataUri(NodeModuleESMInterceptor._loaderScript), {
+		nodeModule.register('./loaderScript.js', {
 			parentURL: import.meta.url,
 			data: { port: port2 },
 			transferList: [port2],

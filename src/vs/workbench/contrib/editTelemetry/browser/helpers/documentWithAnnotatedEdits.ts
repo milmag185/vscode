@@ -3,14 +3,14 @@
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
-import { AsyncIterableProducer } from '../../../../base/common/async.js';
-import { CachedFunction } from '../../../../base/common/cache.js';
-import { Disposable, DisposableStore, toDisposable } from '../../../../base/common/lifecycle.js';
-import { IObservableWithChange, ISettableObservable, observableValue, RemoveUndefined, runOnChange } from '../../../../base/common/observable.js';
-import { AnnotatedStringEdit, IEditData } from '../../../../editor/common/core/edits/stringEdit.js';
-import { StringText } from '../../../../editor/common/core/text/abstractText.js';
-import { IEditorWorkerService } from '../../../../editor/common/services/editorWorker.js';
-import { TextModelEditSource } from '../../../../editor/common/textModelEditSource.js';
+import { AsyncIterableProducer } from '../../../../../base/common/async.js';
+import { CachedFunction } from '../../../../../base/common/cache.js';
+import { Disposable, DisposableStore, toDisposable } from '../../../../../base/common/lifecycle.js';
+import { IObservableWithChange, ISettableObservable, observableValue, RemoveUndefined, runOnChange } from '../../../../../base/common/observable.js';
+import { AnnotatedStringEdit, IEditData } from '../../../../../editor/common/core/edits/stringEdit.js';
+import { StringText } from '../../../../../editor/common/core/text/abstractText.js';
+import { IEditorWorkerService } from '../../../../../editor/common/services/editorWorker.js';
+import { TextModelEditSource } from '../../../../../editor/common/textModelEditSource.js';
 import { IObservableDocument } from './observableWorkspace.js';
 import { AsyncReader, AsyncReaderEndOfStream, mapObservableDelta } from './utils.js';
 
